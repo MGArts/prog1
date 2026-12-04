@@ -1,2 +1,2 @@
-name = input("Vad heter du?")
-print("Hej, "+ name + "!")
+input("Burp")
+print("Hej")
