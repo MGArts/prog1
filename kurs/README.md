@@ -857,3 +857,5 @@ Föreläsningar och Notes: [CS50's Introduction to Programming with Python](http
 | `git pull` i WSL ber om lösenord | Kör `gh auth login` och sedan `gh auth setup-git`. Se [Projektet](https://github.com/sgytek/prog1-uppgifter/blob/main/material/projekt.md#din-server-wsl). |
 | Sidan på `localhost:8000` laddar inte | Körs `uvicorn` fortfarande i WSL-terminalen? Startade du med `--host 0.0.0.0`? |
 | Ändringen syns inte på servern | Har du pushat från Windows och kört `git pull` i WSL? Startade du om `uvicorn`? |
+
+TEST A
