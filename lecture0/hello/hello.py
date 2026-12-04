@@ -1,2 +1,2 @@
 input("Burp")
-print("Hej")
+print("Ada")
