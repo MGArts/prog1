@@ -1,1 +1,2 @@
-print(f"Hej, {input("Vad heter du?")}!")
+name = input("Vad heter du?")
+print("Hej, "+ name + "!")
