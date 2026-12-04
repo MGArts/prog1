@@ -1,2 +1,2 @@
-input("Burp")
-print("Ada")
+name=input("What's your name? ")
+print(f"Hej, {name}!")
