@@ -1,0 +1,1 @@
+print(int(input("First number:"))+int(input("Second number:")))
