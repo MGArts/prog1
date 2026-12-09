@@ -12,15 +12,21 @@
 # else:
 #     print("x is equal to y")
 
-score = int(input("Score: "))
+# def hello(to):
+#     print("hello", to)
 
-if score >= 90 <= 100:
-    print("Grade: A")
-elif score <= score < 90:
-    print("Grade: B")
-elif score <= score < 80:
-    print("Grade: C")
-elif score >=60 and score < 70:
-    print("Grade: D")
-else:
-    print("Grade: F")
+# name = input("What's your name?")
+# hello(name)
+
+# def main():
+#     x = int(input("What's x? "))
+#     print("x squared is", square(x))
+
+# def square(n):
+#     return n * n
+
+# main()
+
+greeting = "Good morning"
+sunny_greeting = greeting.replace("morning", "☀️")
+print(sunny_greeting)

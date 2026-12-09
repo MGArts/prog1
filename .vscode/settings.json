@@ -2,7 +2,10 @@
     // Kursens inställningar. Ändra inte: läraren skickar ut nya versioner.
     // AIn används bara som samtal i chatten. Den föreslår ingen kod medan du skriver.
     "github.copilot.enable": {
-        "*": false
+        "*": true,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
     },
     "github.copilot.nextEditSuggestions.enabled": false,
     "editor.inlineSuggest.enabled": false
