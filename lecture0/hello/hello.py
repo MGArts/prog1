@@ -1,2 +1,1 @@
-print("Vad heter du?")
-print("Hej, Ada!")
+print(f"Hej, {input("Vad heter du?")}!")
